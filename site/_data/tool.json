@@ -1,0 +1,16 @@
+{
+  "repo": "pegel-online-cli",
+  "bin": "pegel",
+  "example": "pegel waters",
+  "documents": "wsv.de",
+  "de": {
+    "title": "Wasserstände der Bundeswasserstraßen",
+    "by": "Wasserstraßenverwaltung",
+    "text": "`pegel` findet Messstellen an Flüssen, Kanälen und Küsten und zeigt aktuelle Wasserstände und Messreihen. Die Daten kommen von PEGELONLINE."
+  },
+  "en": {
+    "title": "Water levels of the federal waterways",
+    "by": "Waterways administration",
+    "text": "`pegel` finds gauges on rivers, canals and coasts and shows current water levels and series of measurements. The data comes from PEGELONLINE."
+  }
+}
